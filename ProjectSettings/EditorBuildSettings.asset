@@ -18,13 +18,13 @@ EditorBuildSettings:
     path: Assets/Scenes/2-1.unity
     guid: 28a71fa955fd1df4e9e31714a48138f7
   - enabled: 1
-    path: Assets/Scenes/2-2.unity
+    path: Assets/Scenes/2-4.unity
     guid: d51b4bb1094b275449211a8cc39f265f
   - enabled: 1
-    path: Assets/Scenes/2-3.unity
+    path: Assets/Scenes/2-5.unity
     guid: 7dd7ef151c2f41b46adb0ff5c6e72155
   - enabled: 1
-    path: Assets/Scenes/2-4.unity
+    path: Assets/Scenes/END.unity
     guid: ea97c5d9f877bea4ca190e3941080b17
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
